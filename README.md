@@ -4,7 +4,7 @@ An end-to-end business intelligence project: **extract** sales data from an oper
 
 ## Data
 
-The [Chinook sample database](https://github.com/lerocha/chinook-database) (SQLite), a widely used teaching database for a digital music store: 59 customers in 24 countries, 3,503 tracks, 412 invoices and 2,240 invoice lines from 2021 to 2025. Chinook's transactions are generated sample data, not a real company's sales, so the figures below show the method, not market facts. The ETL downloads the file on first run.
+The [Chinook sample database](https://github.com/lerocha/chinook-database) (SQLite), a widely used teaching database for a digital music store: 59 customers in 24 countries, 3,503 tracks, 412 invoices and 2,240 invoice lines from 2021 to 2025. Chinook's transactions are generated sample data, not a real company's sales, so the figures below show the method, not market facts. The ETL downloads the file on first run; it is not committed here. Chinook is copyright Luis Rocha and released under the MIT License.
 
 ## Star schema
 
